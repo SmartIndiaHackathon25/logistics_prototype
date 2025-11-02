@@ -1,0 +1,48 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#eff6ff',
+          100: '#dbeafe',
+          200: '#bfdbfe',
+          300: '#93c5fd',
+          400: '#60a5fa',
+          500: '#3b82f6',
+          600: '#2563eb',
+          700: '#1d4ed8',
+          800: '#1e40af',
+          900: '#1e3a8a',
+        },
+      },
+    },
+  },
+  plugins: [],
+  safelist: [
+    'bg-red-100',
+    'bg-red-500',
+    'bg-red-600',
+    'text-red-600',
+    'text-red-800',
+    'bg-orange-100',
+    'text-orange-600',
+    'text-orange-800',
+    'bg-yellow-100',
+    'bg-yellow-500',
+    'text-yellow-600',
+    'text-yellow-800',
+    'bg-green-100',
+    'bg-green-500',
+    'text-green-600',
+    'text-green-800',
+    'bg-blue-100',
+    'bg-blue-500',
+    'text-blue-600',
+    'text-blue-800',
+    'bg-purple-100',
+    'text-purple-800',
+    'bg-gray-100',
+    'text-gray-800',
+  ],
+}
